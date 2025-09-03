@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Dot Variations Generator</title>
+    <meta name="description" content="Generate all possible dot variations for your Gmail address. Free and secure tool that works locally in your browser.">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <section class="generator-section">
+        <div class="container">
+            <h1>Gmail Dot Variations Generator</h1>
+            <p>Enter your Gmail address to generate all possible dot variations.</p>
+            <div class="input-group">
+                <input type="email" id="emailInput" placeholder="yourusername@gmail.com">
+                <button id="generateBtn">Generate</button>
+            </div>
+            <div id="error" class="error-message"></div>
+            <div class="results-header">
+                <h2 id="resultsTitle">Results</h2>
+                <button id="copyBtn" class="hidden">Copy All</button>
+            </div>
+            <div id="resultsContainer">
+                <p id="count">Total variations: 0</p>
+                <div id="results" class="results-list" data-placeholder="Generated emails will appear here..."></div>
+            </div>
+        </div>
+    </section>
+    <script src="./main.js"></script>
+</body>
+</html>
